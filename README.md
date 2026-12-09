@@ -11,7 +11,7 @@ cd desktop
 ```
 
 ### Install dependencies
-Requires Node.js 22.12 or newer (Electron's tooling enforces this; `.nvmrc`
+Requires Node.js 22.22.2+, 24.15+ or 26+ (the build tooling enforces this; `.nvmrc`
 selects a matching version for nvm users).
 ```bash
 npm ci

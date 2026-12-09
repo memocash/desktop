@@ -20,7 +20,7 @@
   "author": "Memo Technology, Inc.",
   "license": "Apache-2.0",
   "engines": {
-    "node": ">=22.12.0"
+    "node": "^22.22.2 || ^24.15.0 || >=26.0.0"
   },
   "build": {
     "appId": "cash.memo.desktop",
@@ -90,5 +90,9 @@
   },
   "trustedDependencies": [
     "electron"
-  ]
+  ],
+  "overrides": {
+    "node-gyp": "^13.2.0",
+    "tar": "^8.0.2"
+  }
 }
